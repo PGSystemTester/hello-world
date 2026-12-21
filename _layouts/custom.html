@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <div id="header_wrap" class="outer">
+    <header class="inner">
+      <h1 id="project_title">{{ page.title | escape }}</h1>
+      <h2 id="project_tagline">{{ page.subtitle | escape }}</h2>
+    </header>
+  </div>
+  <div id="main_content_wrap" class="outer">
+    <main id="main_content" class="inner">
+      {{ content }}
+    </main>
+  </div>
+</body>
+</html>

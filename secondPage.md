@@ -1,3 +1,9 @@
+---
+layout: custom
+title: My Second Page
+subtitle: Exploring Markdown and Habitica
+---
+
 # New Page #
 
 I am interested to see how this can interact with [Habitica](https://habitica.com)

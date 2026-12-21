@@ -1,7 +1,7 @@
 ---
-layout: custom
-title: My Second Page
-subtitle: Exploring Markdown and Habitica
+layout: default
+title: Second Page
+nav_order: 2
 ---
 
 # New Page #
